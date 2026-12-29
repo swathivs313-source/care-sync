@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+groq
+google-genai
+mcp<2
+openai
+chromadb
